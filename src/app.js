@@ -357,7 +357,7 @@ const paintMute = () => { const m = $('#mute'); m.innerHTML = S.mute ? ICON.off 
 
 /* ---------- fit any projector; scroll on phones ---------- */
 function fit() {
-  const { clientWidth: w, clientHeight: h } = document.documentElement, flow = w < 640 || (w < 900 && h > w * .72), k = Math.min(w / 1600, h / 900);
+  const { clientWidth: w, clientHeight: h } = document.documentElement, flow = w < 900 && h > w * .72, k = Math.min(w / 1600, h / 900);
   B.classList.toggle('flow', flow); $('#stage').style.transform = flow ? '' : `translate(${-800 * k}px, ${-450 * k}px) scale(${k})`;
 }
 let fitT; addEventListener('resize', () => { fit(); clearTimeout(fitT); fitT = setTimeout(initDraw, 200); });
