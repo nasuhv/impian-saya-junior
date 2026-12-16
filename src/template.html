@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impian Saya Edisi Junior</title>
+<meta name="claude:search" content="Interactive Malay courseware for a children's vision board workshop. A presenter steps through 31 timed sessions, where the sun is the countdown timer, and opens a 20-page digital activity book with drawing, stickers, moods and a 7-day star chart. Illustrated with sky, hills, a path, a boy and his cat. Also: buku aktiviti, pemasa kelas, classroom timer.">
+<style>/*FONTS*/
+/*CSS*/</style>
+</head>
+<body data-view="home">
+<div id="stage">
+  <div id="world" class="layer" aria-hidden="true"></div>
+  <button id="sun" data-act="sun" aria-label="Buka pemasa besar"></button>
+  <div id="walkers" aria-hidden="true"></div>
+
+  <nav id="bar" aria-label="Menu utama">
+    <button class="round" data-act="home" title="Muka depan" aria-label="Muka depan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg></button>
+    <div class="tabs">
+      <button data-act="view" data-v="session">Sesi</button>
+      <button data-act="view" data-v="book">Buku</button>
+      <button data-act="view" data-v="map">Peta</button>
+    </div>
+    <button id="pill" data-act="view" data-v="timer" title="Buka pemasa besar"><i></i><b></b><span></span></button>
+    <button class="round opt" data-act="mute" id="mute" title="Bunyi kesan"></button>
+    <button class="round opt" data-act="bell" title="Uji loceng" aria-label="Uji loceng"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a2 2 0 0 0-2 2v.3A6.5 6.5 0 0 0 5.500 10.500V15L4 18h16l-1.500-3v-4.500A6.500 6.500 0 0 0 14 4.300V4a2 2 0 0 0-2-2zM9.500 19.500a2.500 2.500 0 0 0 5 0z"/></svg></button>
+    <button class="round opt" data-act="full" title="Skrin penuh" aria-label="Skrin penuh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </nav>
+
+  <main>
+    <section id="home" class="view"></section>
+    <section id="session" class="view"></section>
+    <section id="timer" class="view"></section>
+    <section id="map" class="view"></section>
+    <section id="book" class="view"><div id="sheet"></div><div id="foot"></div></section>
+  </main>
+  <div id="toast" role="status" hidden></div>
+  <canvas id="fx" width="1600" height="900" aria-hidden="true"></canvas>
+</div>
+<script>
+{
+/*DATA*/
+/*APP*/
+}
+</script>
+</body>
+</html>
